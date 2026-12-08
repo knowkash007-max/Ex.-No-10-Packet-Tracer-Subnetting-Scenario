@@ -1,5 +1,5 @@
 # Ex. No: 10 – Packet Tracer: Subnetting Scenario
-# Date: ___________
+# Date: 8/12/2026
 ________________________________________<br>
 # Objective
 Design, configure, and verify an IPv4 subnetting scheme in Cisco Packet Tracer.<br>
@@ -114,6 +114,11 @@ ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2<br>
 •	Successful pings PC ↔ PC<br>
+<img width="1917" height="1020" alt="Screenshot 2026-12-08 120857" src="https://github.com/user-attachments/assets/c422ab32-14f4-4c0b-9615-da64da8addec" />
+<img width="541" height="220" alt="Screenshot 2026-12-08 120533" src="https://github.com/user-attachments/assets/0f214185-0aed-443a-9fa4-7e9bf3491226" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-08 120208" src="https://github.com/user-attachments/assets/a16c8df1-2ba8-42c4-b858-d53d039225db" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-08 120431" src="https://github.com/user-attachments/assets/5a671e70-5121-4071-a4e4-f4a05b6612d5" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-08 173051" src="https://github.com/user-attachments/assets/c106f77e-2947-4f7e-b02b-1b96d85c7605" />
 ________________________________________<br>
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Routers, switches, and PCs were configured with correct addressing. Connectivity within LANs and across WAN was verified.
